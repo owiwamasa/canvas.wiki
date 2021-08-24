@@ -1,2 +1,2 @@
 # Database Schema
-![](https://i.imgur.com/MI4S9wi.png)
+![](https://i.imgur.com/vnhuCSW.png)

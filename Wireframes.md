@@ -2,8 +2,8 @@
 ![](https://i.imgur.com/7BiFHyG.jpeg)
 
 # Artist Page
-![](https://i.imgur.com/p7cagnk.jpeg)
-![](https://i.imgur.com/I63AeI1.jpeg)
+![](https://i.imgur.com/WIRb5Zo.jpeg)
+![](https://i.imgur.com/xHJitL7.jpeg)
 
 # User Page (Inbox is a bonus feature)
 ![](https://i.imgur.com/wjnizao.jpeg)

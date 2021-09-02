@@ -6,7 +6,7 @@
 1. When I'm in the signup form modal:
 > * I can enter my email, username, profile picture and preferred password in the form so that I can access user features on the website.
 2. When I enter invalid data on the signup form:
-> * I can see error messages that inform me of which form fields are correct.
+> * I can see error messages that inform me of which form fields are incorrect.
 
 # Log in
 
@@ -18,7 +18,7 @@
 
 > * I can enter my email and password to access the website.
 2. When I enter invalid data on the log-in form:
-> * I can see error messages that inform me of which form fields are correct.
+> * I can see error messages that inform me of which form fields are incorrect.
 
 # Log Out
 ***

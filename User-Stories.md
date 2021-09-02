@@ -1,7 +1,7 @@
 # Sign Up
 ***
 
-**As an unregistered and unauthorized user, I want to be able to signup for the website via a sign-up form.**
+**As an unregistered and unauthorized user, I can signup for an account via a sign-up form.**
 
 1. When I'm in the signup form modal:
 > * I can enter my email, username, profile picture and preferred password in the form so that I can access user features on the website.
@@ -12,7 +12,7 @@
 
 ***
 
-**As a registered and unauthorized user, I want to be able to log in to access the website.**
+**As a registered and unauthorized user, I can log in to access the website via a login form.**
 
 1. When I'm in the login form modal:
 
@@ -23,7 +23,7 @@
 # Log Out
 ***
 
-**When I’m finished with my session I would like to be able to log out of the website.**
+**When I’m finished with my session I can log out of the website.**
 
 1. As a logged in user, I want to log out via the log out button in the navigation bar.
 2. While on any page of the site:

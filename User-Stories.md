@@ -25,8 +25,8 @@
 
 **When I’m finished with my session I can log out of the website.**
 
-1. As a logged in user, I want to log out via the log out button in the navigation bar.
-2. While on any page of the site:
+1. While on any page of the site:
+> * As a logged in user, I can log out via the log out button in the navigation bar.
 > * I can log out of my account and be redirected to the home page.
 
 # Demo Login

@@ -43,3 +43,11 @@
 # Review Routes (url_prefix: '/api/reviews')
 - GET ('/') => Returns all reviews
 - POST ('/') => Creates a new review
+
+# Conversation Routes (url_prefix: '/api/conversations')
+- GET ('/') => Returns all of the current user's conversations
+- POST ('/') => Creates a new conversation
+
+# Message Routes (url_prefix: '/api/messages')
+- GET ('/') => Returns all messages
+- POST ('/') => Creates a new message

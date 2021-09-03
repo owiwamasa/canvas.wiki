@@ -25,3 +25,8 @@
 - Users can search by 'Username' or 'Artist Tag/ Specialty' in the search bar
 - Home page showcases 'Popular Artists' (sorted by number of completed jobs)
 - Home page displays all 'Artist Tags/ Specialties' 
+
+# 7. Messaging
+- Logged in users can send a message to an artist
+- Artists can reply to message they have received
+- Inbox in profile page displays all conversations and messages to or from that user
